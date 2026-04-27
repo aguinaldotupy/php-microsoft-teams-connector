@@ -169,7 +169,7 @@ class CustomCard implements TeamsConnectorInterface
      * @param array|null $array
      * @return CustomCard
      */
-    public function addFactsText($title, array $array = null)
+    public function addFactsText($title, ?array $array = null)
     {
         $section = ['title' => $title];
         if (!is_null($array)) {
